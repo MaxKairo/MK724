@@ -1,0 +1,8 @@
+build/
+*.exe
+*.pdb
+*.log
+*.user
+*.suo
+.vs/
+custom-processes.txt
