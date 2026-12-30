@@ -58,3 +58,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\test.ps1
 
 - 程序不随系统启动，也不安装服务；只有打开时才会运行。
 - 优先级和 CPU 相关性需要通过 Windows 进程 API 修改，目标进程受保护或权限不足时会显示失败原因。
+
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。该许可证基于 MIT，并排除了 Anthropic 及其关联方；完整条款见 [LICENSE](LICENSE)。
